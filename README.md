@@ -45,3 +45,4 @@ Concentration: **Software Engineering & Cybersecurity**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://linkedin.com/in/villegasjb)
 [![Gmail](https://img.shields.io/badge/Gmail-EA4335?logo=gmail&logoColor=white)](mailto:villegasjoaco11@gmail.com)
+[![Hack The Box](https://img.shields.io/badge/Hack%20The%20Box-111927?logo=hackthebox&logoColor=9FEF00)](https://profile.hackthebox.com/profile/019f6473-7e15-7067-84f8-3e72fa2bd3b5) 
