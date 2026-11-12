@@ -36,8 +36,8 @@ Concentration: **Software Engineering & Cybersecurity**
 ## Certifications / Training
 
 * **Certified Defensive Security Analyst** - Hack The Box (ongoing)
-* **Applied AI Engineering** — CodePath · Honors 
-* **Intermediate Cybersecurity** — CodePath · Honors
+* **Applied AI Engineering** — CodePath with Anthropic · Honors 
+* **Intermediate Cybersecurity** — CodePath with Meta · Honors
 * **Data Science: Machine Learning** — HarvardX
   
 
