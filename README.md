@@ -1,6 +1,6 @@
 # Joaquín Baltasar Villegas
 
-- Data Innovation Engineer @ Zeta Holding GmbH
+- Data Innovation Engineer @ Zeta GmbH
 
 - I build AI/ML-powered security applications with Python to support Cyber Threat Intelligence and security engineering.
 
